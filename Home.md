@@ -10,7 +10,7 @@
 
 <div class=WordSection1>
 
-<h1><span lang=EN>Hello everybody! </span></h1>
+<h1><span lang=EN>Hello everyone! </span></h1>
 
 <p class=MsoNormal><span lang=EN>I am very glad that you have chosen this
 application for your work.</span> Thanks!</span></p>
